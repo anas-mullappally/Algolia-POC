@@ -1,36 +1,77 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Doctors Search POC (Algolia + Next.js + API)
 
-## Getting Started
+This is a **proof of concept (POC)** built using **Next.js (App Router)** and **Algolia Search**, where users can search for doctors by name or related attributes.  
+Instead of directly using Algolia’s frontend search components, this version demonstrates fetching results **via API calls** using **Axios**.
 
-First, run the development server:
+---
+
+## Features
+
+- Search doctors by name
+- Fetch data using Axios API calls
+- Styled with Tailwind CSS
+- Type-safe using TypeScript
+- Securely uses environment variables for Algolia credentials
+- Clean separation of frontend (UI) and backend (API logic)
+
+---
+
+## Tech Stack
+
+| Layer         | Technology                                     |
+| ------------- | ---------------------------------------------- |
+| Frontend      | Next.js (App Router, TypeScript, Tailwind CSS) |
+| Backend       | Node.js + Next.js API Routes                   |
+| Search Engine | Algolia Search                                 |
+| HTTP Client   | Axios                                          |
+
+---
+
+
+---
+
+## Environment Variables
+
+Create a `.env.local` file in the root directory and add the following keys:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+NEXT_PUBLIC_ALGOLIA_ADMIN_KEY=YOUR_ALGOLIA_ADMIN_API_KEY
+NEXT_PUBLIC_ALGOLIA_APP_ID=YOUR_ALGOLIA_APP_ID
+NEXT_PUBLIC_ALGOLIA_SEARCH_KEY=YOUR_ALGOLIA_SEARCH_KEY
+NEXT_PUBLIC_ALGOLIA_INDEX_NAME=YOUR_ALGOLIA_INDEX_NAME
+````
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+> **Note:**
+>
+> - `NEXT_PUBLIC_*` keys are used **client-side** for initialization.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
+## Running the Project
 
-To learn more about Next.js, take a look at the following resources:
+1. **Install dependencies**
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+   ```bash
+   npm install
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+2. **Start development server**
 
-## Deploy on Vercel
+   ```bash
+   npm run dev
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+3. Open your browser and visit
+   👉 [http://localhost:3000](http://localhost:3000)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## License
+
+This project is open-source and available under the **MIT License**.
+
+---
+
+**Author:** [Anas Mullappally](https://github.com/)
+_Built with Next.js, Algolia, and a love for clean code._
